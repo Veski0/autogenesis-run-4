@@ -1,0 +1,8 @@
+{"tool":"self_test","error":"holder is not defined","t":"2026-07-04T16:07:10.763Z"}
+{"test":"tools_in_sync","fail":true,"t":"2026-07-04T16:11:53.857Z"}
+{"ok":false,"mode":"edit","error":"find string not found in core.js","findSnippet":"        if (resultPrev.includes('\\\"ok\\\":true') || resultPrev.includes('\\\"ok\\\":true')) stats.tools.successCount++;","t":"2026-07-04T16:14:28.679Z"}
+{"test":"planner_goal_aware","fail":true,"t":"2026-07-04T16:15:34.354Z"}
+{"test":"tools_in_sync","fail":true,"t":"2026-07-04T16:17:17.833Z"}
+{"test":"tools_in_sync","fail":true,"t":"2026-07-04T16:20:01.709Z"}
+{"test":"file_append","fail":true,"t":"2026-07-04T16:20:36.573Z"}
+{"test":"file_append","fail":true,"t":"2026-07-04T16:20:44.625Z"}
